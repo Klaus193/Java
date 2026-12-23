@@ -11,7 +11,7 @@ Java 21, Spring Boot 3.5.4, Spring MVC, Thymeleaf, Spring Data JPA, H2 и Spring
 Нужны JDK 21 или новее и интернет для первой загрузки Maven и зависимостей. Отдельно устанавливать Maven и базу данных не требуется. Переменная `JAVA_HOME` должна указывать на установленный JDK.
 
 ```bash
-git clone https://github.com/Klaus193/java-library-spring.git
+git clone https://github.com/Klaus193/Java.git
 cd java-library-spring
 ```
 
